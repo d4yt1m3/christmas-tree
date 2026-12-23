@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08172c">
+<title>Merry Christmas · 圣诞快乐</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#08172c;color:#ffe7b7;overflow:hidden;text-align:center}
+canvas,header{position:fixed;inset:0;width:100%;height:100%}
+header{top:6%;pointer-events:none}
+h1{font:italic normal min(10.8vw,8.7vh) Georgia,'Times New Roman',serif;margin:0;letter-spacing:-.055em;text-shadow:0 0 28px #ffc7784d}
+p{font:normal clamp(12px,1.65vh,18px) Songti SC,serif;letter-spacing:.42em;margin:1.2vh 0;color:#fff3da}
+button{position:fixed;right:22px;top:22px;border:1px solid #ffeac657;background:#0a1a3266;color:inherit;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;cursor:pointer}
+button[aria-pressed=true]{background:#ffe6b0;color:#10213a}
+button[aria-pressed=true] path:last-child{display:none}
+@media(max-width:640px){header{top:10%}button{right:14px;top:14px;width:36px;height:36px}}
+</style>
+<canvas aria-label="雪夜里的圣诞树，点按可洒下星光"></canvas>
+<header><h1>Merry Christmas</h1><p>圣诞快乐 · 岁岁平安</p></header>
+<button aria-label="播放音乐" aria-pressed="false"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17V6l11-2v11M9 6v3l11-2"/><ellipse cx="6" cy="17" rx="3" ry="2.4"/><ellipse cx="17" cy="15" rx="3" ry="2.4"/><path d="M3 2l19 20" stroke-width="2"/></svg></button>
+<script src="snow.js"></script>
+</html>
